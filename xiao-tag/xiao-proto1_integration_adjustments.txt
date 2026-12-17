@@ -222,7 +222,7 @@ Geraete-Daten für TTN:
   Device ID  : xiao-proto1
   DevEUI     : C9 7D EE 47 4E 04 FC 30  (MSB-first)
   JoinEUI    : 00 00 00 00 00 00 00 00
-  AppKey     : 54 4B 16 17 FE 40 1B A1 D8 4A 57 C9 BF 0C 9B A5
+  AppKey     : <APPKEY aus config/secrets.local.h - nicht committen>
   LoRaWAN    : 1.0.3 Rev A
   Region     : EU863-870 (EU868)
   Activation : OTAA
@@ -239,7 +239,7 @@ Registrierung über TTN Console (manuell):
      - Regional parameters: RP001 Regional Parameters 1.0.3 revision A
      - JoinEUI: 0000000000000000
      - DevEUI: C97DEE474E04FC30
-     - AppKey: 544B1617FE401BA1D84A57C9BF0C9BA5
+     - AppKey: <APPKEY aus config/secrets.local.h - nicht committen>
      - Device ID: xiao-proto1
 
 Registrierung über TTN HTTP API v3 (mit API-Key):
@@ -274,7 +274,7 @@ Registrierung über TTN HTTP API v3 (mit API-Key):
       },
       "root_keys": {
         "app_key": {
-          "key": "544B1617FE401BA1D84A57C9BF0C9BA5"
+          "key": "<APPKEY aus config/secrets.local.h - nicht committen>"
         }
       }
     },
