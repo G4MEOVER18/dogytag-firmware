@@ -1,5 +1,7 @@
 # DogyTag Firmware
 
+> ***Even the Smallest Guardian Leaves a Trace.***
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PlatformIO](https://img.shields.io/badge/build-PlatformIO-orange.svg)](https://platformio.org)
 [![LoRaWAN](https://img.shields.io/badge/LoRaWAN-1.0.3%20EU868-green.svg)](https://www.thethingsnetwork.org)
@@ -12,6 +14,8 @@ Multi-Radio-Tracking-System für Hunde und Haustiere — vollständig quelloffen
 ---
 
 ## Systemarchitektur
+
+> *Small Tag. Loyal Purpose.*
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -276,3 +280,7 @@ Wenn dieses Projekt deiner eigenen Forschung geholfen hat:
 
 **Kontakt:** [g4me.over.18@gmail.com](mailto:g4me.over.18@gmail.com)
 **PayPal:** [paypal.me/Freakbank1](https://paypal.me/Freakbank1)
+
+---
+
+<p align="center"><em>Identity That Travels.</em></p>
